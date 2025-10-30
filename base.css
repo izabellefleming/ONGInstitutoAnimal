@@ -1,0 +1,248 @@
+/* === RESET E BASE === */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background-color: #fffbea; /* amarelo bebê */
+  color: #5a4b00; /* caramelo escuro */
+}
+
+/* === CABEÇALHO PADRÃO === */
+.cabecalho {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 50px;
+  background: linear-gradient(90deg, #f9e79f, #ffd966);
+  border-radius: 0 0 15px 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.cabecalho .logo img {
+  height: 60px;
+  width: 60px;
+  border-radius: 50%;
+  border: 2px solid white;
+  object-fit: cover;
+  transition: transform 0.3s;
+}
+
+.cabecalho .logo img:hover {
+  transform: scale(1.1);
+}
+
+.cabecalho .menu a {
+  margin-left: 25px;
+  text-decoration: none;
+  color: white;
+  font-weight: 600;
+  font-size: 16px;
+  transition: color 0.3s;
+  position: relative;
+}
+
+.cabecalho .menu a:hover {
+  color: #ffff00;
+}
+
+.cabecalho .menu a.ativo {
+  text-decoration: underline;
+  text-decoration-color: #ffff00;
+  text-underline-offset: 4px;
+}
+
+/* === HERO / SEÇÃO PRINCIPAL === */
+.hero {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  padding: 60px 20px;
+  gap: 40px;
+  text-align: center;
+}
+
+.hero-texto {
+  max-width: 500px;
+}
+
+.hero-texto h2 {
+  font-size: 32px;
+  margin-bottom: 15px;
+  color: #5a4b00;
+}
+
+.hero-texto p {
+  font-size: 18px;
+  margin-bottom: 20px;
+}
+
+.hero-img {
+  width: 300px;
+  border-radius: 20px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  object-fit: cover;
+}
+
+/* === BOTÕES === */
+.botao {
+  display: inline-block;
+  background-color: #ffd966;
+  color: #5a4b00;
+  padding: 12px 25px;
+  border-radius: 12px;
+  font-weight: bold;
+  text-decoration: none;
+  transition: transform 0.2s, background-color 0.3s;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.botao:hover {
+  background-color: #ffec99;
+  transform: scale(1.05);
+}
+
+/* === FORMULÁRIO DE CADASTRO === */
+.cadastro {
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 30px;
+  background: #fffef6;
+  border: 2px solid #fff3c4;
+  border-radius: 20px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+  text-align: center;
+}
+
+.cadastro h2 {
+  color: #5a4b00;
+  margin-bottom: 10px;
+}
+
+.cadastro p {
+  color: #5a4b00;
+  margin-bottom: 25px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  text-align: left;
+}
+
+label {
+  font-weight: 600;
+  color: #5a4b00;
+}
+
+input, select {
+  padding: 10px;
+  border: 1px solid #ffe97d;
+  border-radius: 10px;
+  background-color: #fffdf2;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+input:focus, select:focus {
+  outline: none;
+  border-color: #ffd966;
+  box-shadow: 0 0 5px #ffe97d;
+}
+
+/* === CARDS / DESTAQUES === */
+.destaques {
+  text-align: center;
+  padding: 50px 20px;
+  background-color: #fffef6;
+}
+
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+  max-width: 1100px;
+  margin: auto;
+}
+
+.card {
+  background-color: #fffdf2;
+  border: 2px solid #fff3c4;
+  border-radius: 20px;
+  width: 260px;
+  padding: 20px;
+  transition: transform 0.3s, box-shadow 0.3s;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 12px rgba(0,0,0,0.1);
+}
+
+.card img {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 15px;
+}
+
+.card h3 {
+  color: #5a4b00;
+  margin-bottom: 10px;
+}
+
+.card p {
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+/* === RODAPÉ === */
+footer {
+  background: linear-gradient(90deg, #f9e79f, #ffd966);
+  text-align: center;
+  padding: 15px 0;
+  font-size: 14px;
+  color: #5a4b00;
+  margin-top: 40px;
+  border-radius: 15px 15px 0 0;
+  box-shadow: 0 -2px 6px rgba(0,0,0,0.05);
+}
+
+/* === RESPONSIVIDADE === */
+@media (max-width: 768px) {
+  .cabecalho {
+    flex-direction: column;
+    padding: 15px 20px;
+  }
+
+  .cabecalho .menu {
+    margin-top: 10px;
+  }
+
+  .cabecalho .menu a {
+    margin: 8px;
+  }
+
+  .hero {
+    flex-direction: column;
+  }
+
+  .hero-img {
+    width: 80%;
+  }
+
+  .cards {
+    flex-direction: column;
+    align-items: center;
+  }
+}
