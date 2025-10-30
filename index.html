@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Instinto Animal</title>
+  <style>
+    /* === RESET E BASE === */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background-color: #fffbea; /* amarelo bebê */
+      color: #5a4b00; /* caramelo escuro */
+    }
+
+    h1, h2, h3 {
+      color: #5a4b00;
+    }
+
+    a {
+      text-decoration: none;
+    }
+
+    /* === CABEÇALHO === */
+    .cabecalho {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 50px;
+      background: linear-gradient(90deg, #f9e79f, #ffd966);
+      border-radius: 0 0 15px 15px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    .cabecalho .logo img {
+      height: 60px;
+      width: 60px;
+      border-radius: 50%;
+      border: 2px solid white;
+      object-fit: cover;
+    }
+
+    .menu a {
+      margin-left: 25px;
+      color: white;
+      font-weight: 600;
+      font-size: 16px;
+      transition: color 0.3s;
+    }
+
+    .menu a:hover {
+      color: #ffff00;
+    }
+
+    .menu a.ativo {
+      text-decoration: underline;
+      text-underline-offset: 4px;
+      text-decoration-color: #ffff00;
+    }
+
+    /* === HERO === */
+    .hero {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 60px 20px;
+      gap: 40px;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    .hero-texto {
+      max-width: 500px;
+    }
+
+    .hero-texto h2 {
+      font-size: 32px;
+      margin-bottom: 15px;
+    }
+
+    .hero-texto p {
+      font-size: 18px;
+      margin-bottom: 20px;
+    }
+
+    .botao {
+      display: inline-block;
+      padding: 12px 25px;
+      background-color: #ffd966;
+      color: #5a4b00;
+      border-radius: 12px;
+      font-weight: bold;
+      transition: transform 0.2s, background-color 0.3s;
+    }
+
+    .botao:hover {
+      background-color: #ffec99;
+      transform: scale(1.05);
+    }
+
+    .hero-img {
+      width: 320px;
+      border-radius: 20px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+
+    /* === DESTAQUES === */
+    .destaques {
+      text-align: center;
+      padding: 50px 20px;
+      background-color: #fffef6;
+    }
+
+    .cards {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 25px;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    .card {
+      background-color: #fffdf2;
+      border: 2px solid #fff3c4;
+      border-radius: 20px;
+      width: 260px;
+      padding: 20px;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 6px 12px rgba(0,0,0,0.1);
+    }
+
+    .card img {
+      width: 100px;
+      height: 100px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin-bottom: 15px;
+    }
+
+    footer {
+      background: linear-gradient(90deg, #f9e79f, #ffd966);
+      text-align: center;
+      padding: 15px 0;
+      border-radius: 15px 15px 0 0;
+      margin-top: 40px;
+      color: #5a4b00;
+      box-shadow: 0 -2px 6px rgba(0,0,0,0.05);
+    }
+
+    /* === RESPONSIVIDADE === */
+    @media (max-width: 768px) {
+      .cabecalho {
+        flex-direction: column;
+        padding: 15px 20px;
+      }
+      .menu a {
+        margin: 10px;
+      }
+      .hero {
+        flex-direction: column;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="cabecalho">
+    <div class="logo">
+      <a href="index.html">
+        <img src="assets/img/LOGOATUA.png" alt="Logo Instinto Animal">
+      </a>
+    </div>
+    <nav class="menu">
+      <a href="index.html" class="ativo">Início</a>
+      <a href="projetos.html">Projetos</a>
+      <a href="cadastro.html">Cadastro</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-texto">
+        <h2>Salvando vidas, de quem apenas nos dá amor 💛</h2>
+        <p>Resgatamos animais de rua, promovemos adoções responsáveis e castrações gratuitas.</p>
+        <a href="projetos.html" class="botao">Conheça nossos Projetos</a>
+      </div>
+      <img src="assets/img/LOGOATUA.png" alt="ONG INSTINTO ANIMAL" class="hero-img">
+    </section>
+
+    <section class="destaques">
+      <h2>Como você pode ajudar 💕</h2>
+      <div class="cards">
+        <div class="card">
+          <img src="assets/img/index1.png" alt="Adote">
+          <h3>Adote</h3>
+          <p>Dê uma nova chance a um amigo de quatro patas e mude uma vida.</p>
+        </div>
+        <div class="card">
+          <img src="assets/img/index2.png" alt="Voluntário">
+          <h3>Seja Voluntário</h3>
+          <p>Ajude nas feiras e campanhas com seu tempo e carinho.</p>
+        </div>
+        <div class="card">
+          <img src="assets/img/index3.png" alt="Doação">
+          <h3>Doe</h3>
+          <p>Contribua para manter nossos projetos e garantir cuidados aos animais.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Instinto Animal — contato@instintoanimal.org.br</p>
+  </footer>
+
+</body>
+</html>
